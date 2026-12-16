@@ -1,0 +1,93 @@
+# CUSTOMER PURCHASE BEHAVIOUR PREDICTION USING MACHINE LEARNING
+
+## 1. Introduction
+
+This project focuses on analysing customer behaviour and predicting whether a customer will purchase a product using Machine Learning.
+
+The dataset contains customer details such as age, gender, annual income, website visits, session duration, and purchase status.
+
+The main aim is to understand customer behaviour and build a model that can predict purchase decisions.
+
+## 2. Objectives
+
+- Analyse the customer behaviour dataset.
+- Clean missing and duplicate data.
+- Perform Exploratory Data Analysis (EDA).
+- Build Machine Learning classification models.
+- Compare the performance of different models.
+
+## 3. Tools and Technologies Used
+
+- Python
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Scikit-learn
+- Jupyter Notebook
+- VS Code
+
+## 4. Data Preprocessing
+
+The original dataset contained 1,004 records and 9 columns.
+
+During preprocessing:
+- Removed 4 duplicate records.
+- Filled missing numerical values using median.
+- Filled missing gender values using mode.
+- Converted gender into numerical values using One-Hot Encoding.
+- Separated input features and the target variable.
+- Split the dataset into 80% training data and 20% testing data.
+
+After preprocessing, the dataset contained 1,000 records with no missing values.
+
+## 5. Exploratory Data Analysis
+
+EDA was performed using graphs to understand customer behaviour.
+
+The visualizations included:
+- Purchase distribution using a count plot.
+- Customer age distribution using a histogram.
+- Correlation heatmap to understand relationships between numerical features.
+
+The analysis showed that approximately 18% of customers purchased products, while 82% did not purchase.
+
+## 6. Model Development
+
+Two Machine Learning algorithms were used:
+
+**Logistic Regression:** Used to predict whether a customer is likely to purchase a product.
+
+**Random Forest:** Used multiple decision trees to make purchase predictions.
+
+Both models were trained and tested using the prepared dataset.
+
+## 7. Model Evaluation
+
+The models were evaluated using accuracy, precision, recall, F1-score, confusion matrix, and ROC-AUC.
+
+| Metric | Logistic Regression | Random Forest |
+|---|---:|---:|
+| Accuracy | 61% | 77% |
+| Precision | 0.27 | 0.34 |
+| Recall | 0.69 | 0.31 |
+| F1-score | 0.39 | 0.32 |
+| ROC-AUC | 0.66 | 0.60 |
+
+Random Forest achieved higher accuracy, while Logistic Regression identified more actual purchasing customers.
+
+## 8. Feature Importance
+
+According to the Random Forest model, the most important features were:
+1. Annual Income
+2. Average Session Duration
+3. Age
+
+These features were useful for predicting customer purchase behaviour.
+
+## 9. Conclusion
+
+Through this project, I learned how to clean and analyse data, create visualizations, and build Machine Learning models using Python.
+
+Random Forest achieved better overall accuracy, while Logistic Regression performed better in identifying purchasing customers.
+
+This project helped me understand the basic workflow of a Machine Learning classification problem and how it can be applied to real-world customer behaviour analysis.
+
